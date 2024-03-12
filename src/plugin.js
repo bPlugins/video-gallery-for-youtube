@@ -48,7 +48,7 @@ const RenderPlugin = () => {
 
                 <InputControl className="ytvgbInputControl" value={key} onChange={val => { setIfbData({ ...ifbData, key: val }); }} />
                 <div className='ytvgbApiKeyConfig'>
-                    <a href='https://bplugins.com/docs/youtube/guide/authorization' target="_blank" rel='noreferrer'>Get Api Key</a>
+                    <a href='https://bplugins.com/docs/video-gallery-for-youtube/guides/credentials/#authorization' target="_blank" rel='noreferrer'>Get Api Key</a>
                 </div>
                 <Button className='apiBtn' disabled={loadingOnSet} onClick={onSaveData} >{__('Save Information', 'yt-video-gallery')}</Button>
 

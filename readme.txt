@@ -9,11 +9,13 @@ Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-You can display YouTube channel and playlist videos on your website.
+Effortlessly create stunning video galleries from your YouTube channel with the Video Gallery For YouTube Gutenberg block.
 
 == Description ==
 
-A user can embed YouTube videos. To embed videos, an API key needs to be generated from the Google Developer Console. You need to generate a valid API key for this purpose.
+The Video Gallery For YouTube plugin empowers you to effortlessly create visually stunning video galleries directly from your YouTube channel. Seamlessly integrated with Gutenberg, this plugin offers an intuitive block interface for easy customization and embedding. Showcase your videos in style, with options to configure the layout, player controls, and video information display. Elevate your website's multimedia experience and engage your audience with captivating video content.
+
+**[Demos](https://bplugins.com/products/video-gallery-for-youtube/#demos)**
 
 = Features =
 * Display YouTube channel or playlist videos.

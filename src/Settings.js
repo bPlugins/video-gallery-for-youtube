@@ -6,7 +6,7 @@ import { PanelBody, PanelRow, TabPanel, ToggleControl, SelectControl, RangeContr
 import produce from 'immer';
 
 // Settings Components
-import { Label, BColor, BDevice, Typography } from '../../Components';
+import { Label, BColor, BDevice, Typography, HelpPanel } from '../../Components';
 
 import { tabController } from '../../Components/utils/functions';
 import { emUnit, perUnit, pxUnit } from '../../Components/utils/options';
@@ -50,6 +50,8 @@ const Settings = ({ attributes, setAttributes, setNextPageToken }) => {
 		<InspectorControls>
 			<TabPanel className='bPlTabPanel' activeClass='activeTab' tabs={generalStyleTabs} onSelect={tabController}>{tab => <>
 				{'general' === tab.name && <>
+					<HelpPanel slug="video-gallery-for-youtube" docsLink="https://bplugins.com/docs/video-gallery-for-youtube" />
+
 					<PanelBody className='bPlPanelBody ytvgbbPlPanelBody' title={__('Configure', 'yt-video-gallery')}>
 						<button className='ytvgbTopBtn' onClick={() => {
 							wp.data.dispatch('core/edit-post').openGeneralSidebar('ytvgb-gallery/youTube-video-gallery');
@@ -74,9 +76,9 @@ const Settings = ({ attributes, setAttributes, setNextPageToken }) => {
 							<h2>Help</h2>
 							{
 								resource === "channel" ? <div className='actionBtn'>
-									<a className='ytvgbActionHelp' href='https://bplugins.com/docs/youtube/guide/channel-id' target='__blank'>Official</a>
+									<a className='ytvgbActionHelp' href='https://bplugins.com/docs/video-gallery-for-youtube/guides/credentials/#channel' target='__blank'>Official</a>
 									<a className='ytvgbActionHelp' href='https://commentpicker.com/youtube-channel-id.php' target='__blank'>Unofficial</a></div>
-									: <div className='mainAction'>  <a className='ytvgbActionHelp' href='https://bplugins.com/docs/youtube/guide/playlist-id' target='__blank'>Official</a></div>
+									: <div className='mainAction'>  <a className='ytvgbActionHelp' href='https://bplugins.com/docs/video-gallery-for-youtube/guides/credentials/#playlist' target='__blank'>Official</a></div>
 							}</div>
 						<Label className="mt15"> {__('Total Videos', 'yt-video-gallery')} </Label>
 						<RangeControl value={localConfig?.perPage} onChange={(val) => {
