@@ -4,7 +4,7 @@ Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, YouTube gallery, video gallery, YouTube, Gutenberg block
 Requires at least: 5.0+
 Tested up to: 6.4.3
-Stable tag: 1.0.2
+Stable tag: 1.0.4
 Requires PHP: 7.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
@@ -112,6 +112,12 @@ You can post your questions on the [support forum here](https://wordpress.org/su
  
 == Changelog ==
 
+= 1.0.4 (14 March, 2024) =
+* New feature load more button added
+
+= 1.0.3 (13 March, 2024) =
+* New option added: Box padding and border.
+
 = 1.0.2 (10 March,2024) =
 * Solved all issues.
 
@@ -120,6 +126,12 @@ You can post your questions on the [support forum here](https://wordpress.org/su
 
 
 == Upgrade Notice ==
+
+= 1.0.4 (14 March, 2024) =
+* New feature load more button added
+
+= 1.0.3 (13 March, 2024) =
+* New option added: Box padding and border.
 
 = 1.0.2 (10 March,2024) =
 * Solved all issues.

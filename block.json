@@ -128,6 +128,25 @@
 				"iconSize": 15,
 				"iconColor": "#000"
 			}
+		},
+		"boxPadding": {
+			"type": "object",
+			"default": {
+				"top": "0px",
+				"right": "0px",
+				"bottom": "0px",
+				"left": "0px"
+			}
+		},
+		"boxBorder": {
+			"type": "object",
+			"default": {
+				"width": "1px",
+				"style": "solid",
+				"color": "#0000",
+				"side": "all",
+				"radius": "3px"
+			}
 		}
 	},
 	"supports": {

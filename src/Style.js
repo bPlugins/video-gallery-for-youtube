@@ -1,8 +1,8 @@
-import { getTypoCSS } from '../../Components/utils/getCSS';
+import { getBoxValue } from '../../Components/utils/functions';
+import { getBorderCSS, getTypoCSS } from '../../Components/utils/getCSS';
 
 const Style = ({ attributes, clientId }) => {
-	const { columnGap, rowGap, img, titleTypo, titleColor, descTypo, descColor, info, player } = attributes;
-
+	const { columnGap, rowGap, img, titleTypo, titleColor, descTypo, descColor, info, player, boxPadding, boxBorder } = attributes;
 	const mainEle = `#ytvgbYouTubeVideoGallery-${clientId}`;
 	const galleryDirectoryEle = `${mainEle} .videoGallery`;
 	const playlistDetailsEle = `${mainEle} .playlist`;
@@ -17,6 +17,11 @@ const Style = ({ attributes, clientId }) => {
 
 		${galleryDirectoryEle} {
 			grid-gap: ${rowGap} ${columnGap};
+		}
+
+		${galleryDirectoryEle} .singleItem {
+			padding:${getBoxValue(boxPadding)};
+			${getBorderCSS(boxBorder)};
 		}
 
 		${galleryDirectoryEle} .singleItem .videosTitle h1 a {

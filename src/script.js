@@ -21,9 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
 			<Style attributes={attributes} clientId={attributes.cId} />
 			<RenderVideos attributes={attributes} apiKey={key} />
 		</>);
-
 		directory?.removeAttribute('data-attributes');
-
 	});
 });
 
@@ -32,12 +30,12 @@ const RenderVideos = ({ attributes, apiKey }) => {
 
 	const { configure } = attributes;
 	const { id } = configure;
-	const [loading, setLoading] = useState(false);
+	const [loading, setLoading] = useState(true);
 	const [nextPageToken, setNextPageToken] = useState(null);
 	const [videos, setVideos] = useState([]);
 	const [error, setError] = useState(null);
 
-	const callVideos = () => getVideos(apiKey, attributes, setLoading, nextPageToken, setNextPageToken, setVideos, setError);
+	const callVideos = () => getVideos(apiKey, attributes, setLoading, nextPageToken, setNextPageToken, setVideos, videos, setError);
 
 	useEffect(() => {
 		if (apiKey && id) {
@@ -45,17 +43,13 @@ const RenderVideos = ({ attributes, apiKey }) => {
 		}
 	}, [apiKey]);
 
-	const RenderContent = () => {
-		if (loading) {
-			return <div className='ytvgbPreloader'>{preloader}</div>
-		} else if (videos.length) {
-			return <div className="ytvgbYouTubeVideoGallery">
-				<VideoLayout attributes={attributes} videos={videos} callVideos={callVideos} />
-			</div>
-		} else {
-			<span></span>
-		}
-	}
+	return <RenderContent videos={videos} attributes={attributes} loading={loading} callVideos={callVideos} nextPageToken={nextPageToken} />
+}
 
-	return <RenderContent />
+
+export const RenderContent = ({ videos, attributes, loading, callVideos, nextPageToken }) => {
+
+	return <div className="ytvgbYouTubeVideoGallery">
+		<VideoLayout attributes={attributes} isLoading={loading} videos={videos} callVideos={callVideos} nextPageToken={nextPageToken} preloader={preloader} />
+	</div>
 }

@@ -1,6 +1,5 @@
 
-
-export const getVideos = (key = '', attributes, setLoading, nextPageToken, setNextPageToken, setVideos, setError) => {
+export const getVideos = (key = '', attributes, setLoading, nextPageToken, setNextPageToken, setVideos, videos, setError) => {
     const { configure } = attributes;
     const { id, perPage, orderBy, resource } = configure;
     const isChannel = 'channel' === resource;
@@ -41,7 +40,7 @@ export const getVideos = (key = '', attributes, setLoading, nextPageToken, setNe
                                         const item2 = data?.items?.find((item) => item?.id === videoId);
                                         return Object.assign({}, item1, item2);
                                     });
-                                    setVideos(newData);
+                                    setVideos([...videos, ...newData]);
                                     setError(null);
                                 })
                                 .catch((err) => {

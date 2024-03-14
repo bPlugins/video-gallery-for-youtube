@@ -6,11 +6,13 @@ import { playIcon, playPause } from '../utils/icons';
 import Description from './Child/Description';
 import SinglePlayer from './Child/SinglePlayer';
 import Title from './Child/Title';
+import LoadMore from './LoadMore';
 
-const Playlist = ({ attributes, videos }) => {
+const Playlist = ({ attributes, videos, callVideos, nextPageToken }) => {
 
-    const { player, desc } = attributes;
+    const { player, desc, configure } = attributes;
     const [videoId, setVideoId] = useState(null);
+    const { perPage } = configure;
 
     useEffect(() => {
         setVideoId(videos[0].id);
@@ -42,7 +44,7 @@ const Playlist = ({ attributes, videos }) => {
                 </div>
             })}
 
-            {/* {perPage <= videos.length && (<LoadMore callVideos={callVideos} />)} */}
+            {(perPage <= videos.length && nextPageToken) && (<LoadMore callVideos={callVideos} />)}
         </div>
 
     </div>

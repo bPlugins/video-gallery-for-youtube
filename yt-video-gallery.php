@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Video Gallery For YouTube
  * Description: You can display YouTube channel and playlist videos on your website.
- * Version: 1.0.2
+ * Version: 1.0.4
  * Author: bplugins
  * Author URI: http://bplugins.com
  * License: GPLv3
@@ -14,7 +14,15 @@
 if (!defined('ABSPATH')) {exit;}
 
 // Constant
-define('YTVGB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST'] ? time() : '1.0.2');
+if ('localhost' === $_SERVER['HTTP_HOST']) {
+    $plugin_version = time();
+} else {
+    $plugin_version = '1.0.4';
+
+}
+define('YTVGB_PLUGIN_VERSION', $plugin_version);
+
+// define('YTVGB_PLUGIN_VERSION', 'localhost' === $_SERVER['HTTP_HOST']  time() : '1.0.3');
 define('YTVGB_DIR', plugin_dir_url(__FILE__));
 define('YTVGB_ASSETS_DIR', plugin_dir_url(__FILE__) . 'assets/');
 

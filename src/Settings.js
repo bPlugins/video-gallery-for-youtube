@@ -2,11 +2,11 @@
 import { useState, useRef } from 'react';
 import { __ } from '@wordpress/i18n';
 import { InspectorControls } from '@wordpress/block-editor';
-import { PanelBody, PanelRow, TabPanel, ToggleControl, SelectControl, RangeControl, __experimentalUnitControl as UnitControl, __experimentalNumberControl as NumberControl, __experimentalInputControl as InputControl } from '@wordpress/components';
+import { PanelBody, PanelRow, TabPanel, ToggleControl, SelectControl, RangeControl, __experimentalUnitControl as UnitControl, __experimentalNumberControl as NumberControl, __experimentalInputControl as InputControl, __experimentalBoxControl as BoxControl, } from '@wordpress/components';
 import produce from 'immer';
 
 // Settings Components
-import { Label, BColor, BDevice, Typography, HelpPanel } from '../../Components';
+import { Label, BColor, BDevice, Typography, HelpPanel, BorderControl } from '../../Components';
 
 import { tabController } from '../../Components/utils/functions';
 import { emUnit, perUnit, pxUnit } from '../../Components/utils/options';
@@ -16,7 +16,7 @@ import { debounce, checkLayout } from './utils/functions';
 import { useEffect } from '@wordpress/element';
 
 const Settings = ({ attributes, setAttributes, setNextPageToken }) => {
-	const { columns, columnGap, rowGap, configure, player, img, title, desc, layout, titleTypo, titleColor, descTypo, descColor, info } = attributes;
+	const { columns, columnGap, rowGap, configure, player, img, title, desc, layout, titleTypo, titleColor, descTypo, descColor, info, boxPadding, boxBorder } = attributes;
 
 	const { bRadius } = img;
 	const { height, controls, mute, rel, autoPlay, modestBranding, fs } = player;
@@ -161,6 +161,14 @@ const Settings = ({ attributes, setAttributes, setNextPageToken }) => {
 				</>}
 
 				{'style' === tab.name && <>
+
+					<PanelBody className='bPlPanelBody' title={__('Box', 'yt-video-gallery')} initialOpen={false}>
+
+						<BoxControl label={__('Padding', 'b-testimonials-block')} values={boxPadding} onChange={val => setAttributes({ boxPadding: val })} resetValues={{ top: "10px", right: "10px", bottom: "10px", left: "10px" }} units={[pxUnit(3), emUnit(2)]} />
+
+						<BorderControl label={__('Border', 'yt-video-gallery')} value={boxBorder} onChange={(val) => setAttributes({ boxBorder: val })} />
+
+					</PanelBody>
 
 					<PanelBody className='bPlPanelBody' title={__('Image', 'yt-video-gallery')} initialOpen={false}>
 						<UnitControl className='mt10' label={__('Radius:', 'business-review')} labelPosition='left' value={bRadius} onChange={val => setAttributes({ img: { ...img, bRadius: val } })} units={[pxUnit(10), perUnit(100)]} isResetValueOnUnitChange={true} />

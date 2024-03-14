@@ -30,7 +30,7 @@ const Edit = props => {
 	const { key = '' } = data || {};
 
 	const callVideos = () => {
-		getVideos(key, attributes, setLoading, nextPageToken, setNextPageToken, setVideos, setError);
+		getVideos(key, attributes, setLoading, nextPageToken, setNextPageToken, setVideos, videos, setError);
 	};
 
 	useEffect(() => {
@@ -47,7 +47,7 @@ const Edit = props => {
 
 	useEffect(() => {
 		if (key && id) {
-			getVideos(key, attributes, setLoading, null, setNextPageToken, setVideos, setError);
+			getVideos(key, attributes, setLoading, null, setNextPageToken, setVideos, [], setError);
 		}
 	}, [key, id, orderBy, perPage]);
 
@@ -57,29 +57,35 @@ const Edit = props => {
 		<div className={className} id={`ytvgbYouTubeVideoGallery-${clientId}`}>
 			<Style attributes={attributes} clientId={clientId} />
 
-			<RenderContent attributes={attributes} apiKey={key} callVideos={callVideos} videos={videos} loading={loading} isLoading={isLoading} error={error} />
+			<RenderContent attributes={attributes} apiKey={key} callVideos={callVideos} videos={videos} loading={loading} isLoading={isLoading} nextPageToken={nextPageToken} error={error} />
 		</div>
 	</>;
 };
 export default Edit;
 
 
-export const RenderContent = ({ attributes, apiKey, callVideos, videos, loading, isLoading, error }) => {
+export const RenderContent = ({ attributes, apiKey, callVideos, videos, loading, isLoading, nextPageToken, error }) => {
 
 	const { id } = attributes.configure;
-	if (loading || isLoading) {
-		return <div className='ytvgbPreloader'>{preloader}</div>
-	} else if (!apiKey) {
+
+	// return <h3>nothing to hide</h3>
+	// if (loading || isLoading) {
+	// 	return <>{preloader}</>
+	// }
+	// else
+	if (!apiKey) {
 		return <Message message={__('Please Insert Your Valid YouTube API Key!', 'yt-video-gallery')} type='error' />
 	} else if (!id) {
 		return <Message message={__('Please Insert Resource ID!', 'yt-video-gallery')} type='error' />
 	} else if (error) {
 		return <Message message={error} type='error' />
-	} else if (!videos?.length) {
-		return <Message message={__('No Videos Found!', 'yt-video-gallery')} />
+	} else if (isLoading) {
+		return <><div className='ytvgbPreloader'>{preloader}</div></>
 	} else {
-		return <div className="ytvgbYouTubeVideoGallery">
-			<VideoLayout attributes={attributes} videos={videos} callVideos={callVideos} />
-		</div>
+		return <>
+			<div className="ytvgbYouTubeVideoGallery">
+				<VideoLayout isLoading={loading || isLoading} attributes={attributes} videos={videos} callVideos={callVideos} nextPageToken={nextPageToken} preloader={preloader} />
+			</div>
+		</>
 	}
 }
