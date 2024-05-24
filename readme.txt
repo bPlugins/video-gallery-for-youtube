@@ -1,5 +1,5 @@
 === Video Gallery For YouTube ===
-Contributors: abuhayat, btechnologies
+Contributors: bplugins, abuhayat, btechnologies
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, YouTube gallery, video gallery, YouTube, Gutenberg block
 Requires at least: 5.0+
@@ -15,7 +15,7 @@ Effortlessly create stunning video galleries from your YouTube channel with the 
 
 The Video Gallery For YouTube plugin empowers you to effortlessly create visually stunning video galleries directly from your YouTube channel. Seamlessly integrated with Gutenberg, this plugin offers an intuitive block interface for easy customization and embedding. Showcase your videos in style, with options to configure the layout, player controls, and video information display. Elevate your website's multimedia experience and engage your audience with captivating video content.
 
-**[Demos](https://bplugins.com/products/video-gallery-for-youtube/#demos)**
+**[Demos](https://bplugins.com/products/video-gallery-for-youtube/#demos)** | **[Documentation](https://bplugins.com/docs/video-gallery-for-youtube)**
 
 = Features =
 * Display YouTube channel or playlist videos.

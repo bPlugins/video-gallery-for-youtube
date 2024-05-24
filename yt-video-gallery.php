@@ -3,7 +3,7 @@
  * Plugin Name: Video Gallery For YouTube
  * Description: You can display YouTube channel and playlist videos on your website.
  * Version: 1.0.4
- * Author: bplugins
+ * Author: bPlugins
  * Author URI: http://bplugins.com
  * License: GPLv3
  * License URI: https://www.gnu.org/licenses/gpl-3.0.txt
