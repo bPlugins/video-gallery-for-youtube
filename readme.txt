@@ -17,6 +17,10 @@ The Video Gallery For YouTube plugin empowers you to effortlessly create visuall
 
 **[Demos](https://bplugins.com/products/video-gallery-for-youtube/#demos)** | **[Documentation](https://bplugins.com/docs/video-gallery-for-youtube)**
 
+
+= Quick start tutorial =
+https://www.youtube.com/watch?v=ii9Q-89wfZo
+
 = Features =
 * Display YouTube channel or playlist videos.
 * Filter videos by order (Date, Title, Rating).

@@ -3,7 +3,7 @@ import { useState, useRef } from 'react';
 import { __ } from '@wordpress/i18n';
 import { InspectorControls } from '@wordpress/block-editor';
 import { PanelBody, PanelRow, TabPanel, ToggleControl, SelectControl, RangeControl, __experimentalUnitControl as UnitControl, __experimentalNumberControl as NumberControl, __experimentalInputControl as InputControl, __experimentalBoxControl as BoxControl, } from '@wordpress/components';
-import produce from 'immer';
+import { produce } from 'immer';
 
 // Settings Components
 import { Label, BColor, BDevice, Typography, HelpPanel, BorderControl } from '../../Components';

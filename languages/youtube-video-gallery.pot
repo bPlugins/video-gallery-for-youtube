@@ -1,4 +1,4 @@
-# Copyright (C) 2024 bplugins
+# Copyright (C) 2024 bPlugins
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
@@ -9,24 +9,28 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2024-03-15T05:23:18+00:00\n"
+"POT-Creation-Date: 2024-05-28T04:21:59+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.6.0\n"
+"X-Generator: WP-CLI 2.10.0\n"
 "X-Domain: yt-video-gallery\n"
 
 #. Plugin Name of the plugin
+#: D:\Ampps\www\wordpress\wp-content\plugins\yt-video-gallery\yt-video-gallery.php
 msgid "Video Gallery For YouTube"
 msgstr ""
 
 #. Description of the plugin
+#: D:\Ampps\www\wordpress\wp-content\plugins\yt-video-gallery\yt-video-gallery.php
 msgid "You can display YouTube channel and playlist videos on your website."
 msgstr ""
 
 #. Author of the plugin
-msgid "bplugins"
+#: D:\Ampps\www\wordpress\wp-content\plugins\yt-video-gallery\yt-video-gallery.php
+msgid "bPlugins"
 msgstr ""
 
 #. Author URI of the plugin
+#: D:\Ampps\www\wordpress\wp-content\plugins\yt-video-gallery\yt-video-gallery.php
 msgid "http://bplugins.com"
 msgstr ""
 
