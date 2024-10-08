@@ -3,7 +3,7 @@ Contributors: bplugins, abuhayat, btechnologies
 Donate link: https://www.buymeacoffee.com/abuhayat
 Tags: block, YouTube gallery, video gallery, YouTube, Gutenberg block
 Requires at least: 5.0+
-Tested up to: 6.4.3
+Tested up to: 6.6.2
 Stable tag: 1.0.4
 Requires PHP: 7.1
 License: GPLv3 or later
@@ -15,13 +15,32 @@ Effortlessly create stunning video galleries from your YouTube channel with the 
 
 The Video Gallery For YouTube plugin empowers you to effortlessly create visually stunning video galleries directly from your YouTube channel. Seamlessly integrated with Gutenberg, this plugin offers an intuitive block interface for easy customization and embedding. Showcase your videos in style, with options to configure the layout, player controls, and video information display. Elevate your website's multimedia experience and engage your audience with captivating video content.
 
-**[Demos](https://bplugins.com/products/video-gallery-for-youtube/#demos)** | **[Documentation](https://bplugins.com/docs/video-gallery-for-youtube)**
 
+**[Demos](https://bplugins.com/products/video-gallery-for-youtube/#demos)** | **[Documentation](https://bplugins.com/docs/yt-video-gallery)**
 
-= Quick start tutorial =
-https://www.youtube.com/watch?v=ii9Q-89wfZo
+## Here are the best YouTube Video Galleries for WordPress ★★★★★ ##
 
-= Features =
+The Video Gallery for YouTube plugin allows you to embed channel and playlist videos on your website Easily customizable.
+
+[youtube https://www.youtube.com/watch?v=ii9Q-89wfZo]
+
+Additionally, this plugin enables you to present your video content more attractively. You can create a stunning website design by combining different layouts.
+ 
+## Who is the video gallery YouTube block for? ##
+
+* **YouTuber**
+* **Content Creators and Bloggers**
+* **Business Websites**
+* **Educational Sites**
+* **Portfolio and Media Sites**
+* **Marketers and Influencers**
+
+YouTube videos can be embedded into websites effortlessly with the Video Gallery for YouTube plugin.
+
+### The Video Gallery for the Revolutionary Feature on YouTube ###
+
+See the features that make Video Gallery for YouTube the **Greatest WordPress YouTube Video Gallery**.
+
 * Display YouTube channel or playlist videos.
 * Filter videos by order (Date, Title, Rating).
 * Set the number of videos per page.
@@ -35,6 +54,35 @@ https://www.youtube.com/watch?v=ii9Q-89wfZo
 * Set the border radius for cover images.
 * Customize title typography and color.
 * Adjust video info size and color.
+ 
+
+### Why Video Gallery for Youtube is such a Revolutionary? ###
+
+* **Configuration** — Channels and playlist videos are easily configurable..
+
+* **Channels or Playlists** — Channels or playlists can be displayed on video websites as needed.
+
+* **Layout** — There are three types of layout: grid, grid details and playlist.
+
+* **Video Description** — A short description can be added to each video to help viewers understand the content.
+
+* **Responsive Design** — The website performs seamlessly on mobile and tablet devices, enhancing the user experience.
+
+* **Customization** - Website design and features can be tailored to your specific requirements.
+
+#### Video Gallery For YouTube is perfect for: ####
+✔ Bloggers
+✔ Course Creators
+✔ Coaches / Trainers
+✔ eCommerce Store Owners
+✔ Niche Sites
+✔ Businesses
+✔ Local Businesses
+✔ Startups
+✔ Personal Brands
+✔ Real Estate Agents
+✔ Artists & Photographers
+✔ All WordPress Websites
 
 = How to use =
 - Go to the Plugins Menu in WordPress
